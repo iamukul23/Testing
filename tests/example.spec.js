@@ -36,7 +36,6 @@ test('has title', async ({ page }) => {
   }
   await page.locator("//div[@id='tab_5']//button[text()='29']").click();
 
-await page.locator("//*[@id='comboCustomize0']").click();
 
 
 await page.waitForTimeout(2000);
